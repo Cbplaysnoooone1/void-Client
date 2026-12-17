@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "voidclient",
+	"version": "${version}",
+	"name": "Void Client",
+	"description": "A clean, legit utility client: HUD, keystrokes, zoom, toggle sprint and a module menu (Right Shift).",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.voidclient.VoidClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
